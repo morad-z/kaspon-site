@@ -1,0 +1,52 @@
+/* Kaspon's pages: the app's warm paper, card stock and cobalt lacquer
+   (DESIGN.md, "The Lacquered Wallet"); Rubik served from here. */
+@font-face { font-family: Rubik; src: url(fonts/Rubik-Regular.ttf) format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Rubik; src: url(fonts/Rubik-SemiBold.ttf) format("truetype"); font-weight: 600; font-display: swap; }
+
+:root {
+  --paper: #F6F3EC; --card: #FFFDF8; --ink: #1D1B16; --muted: #4D483D;
+  --hair: #D6CFC1; --cobalt: #2340D8; --cobalt-top: #2643E0; --cobalt-deep: #1A33BE;
+  --lime: #C6F135; --link: #1D37C6;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #141311; --card: #1C1B18; --ink: #EAE6DD; --muted: #B9B3A6; --hair: #3A372F; --link: #AFC0FF; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.7 Rubik, system-ui, sans-serif; }
+
+.canopy {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 22px max(20px, calc((100% - 720px) / 2)) 34px;
+  background: linear-gradient(180deg, var(--cobalt-top), var(--cobalt) 60%, var(--cobalt-deep));
+  color: #fff; border-radius: 0 0 28px 28px;
+  box-shadow: 0 10px 24px -14px rgba(26, 51, 190, .55);
+}
+.brand { color: #fff; text-decoration: none; font-weight: 600; font-size: 22px; display: inline-flex; align-items: center; gap: 10px; }
+.brand .latin { font-weight: 400; opacity: .8; font-size: 16px; }
+.bead { width: 12px; height: 12px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 10px rgba(198, 241, 53, .8); }
+.lang { color: #fff; font-size: 15px; text-decoration: none; border: 1px solid rgba(255,255,255,.45); border-radius: 999px; padding: 6px 14px; }
+.lang:hover, .lang:focus-visible { background: rgba(255,255,255,.14); }
+
+main { max-width: 720px; margin: -18px auto 0; padding: 0 16px 40px; display: grid; gap: 20px; }
+.sheet { background: var(--card); border: 1px solid var(--hair); border-radius: 22px; padding: 28px clamp(20px, 5vw, 40px) 22px; }
+.sheet h1 { font-size: 26px; line-height: 1.25; margin: 0 0 4px; letter-spacing: -.01em; }
+.sheet h2 { font-size: 19px; margin: 30px 0 6px; padding-top: 18px; border-top: 1px solid var(--hair); }
+.sheet h1 + p { color: var(--muted); font-size: 15px; margin-top: 0; }
+.sheet p, .sheet li { color: var(--ink); }
+.sheet ul { padding-inline-start: 22px; }
+.sheet li { margin: 8px 0; }
+.sheet li::marker { color: var(--cobalt); }
+.back { margin: 0 0 8px; font-size: 15px; }
+a { color: var(--link); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 3px; border-radius: 4px; }
+
+footer { max-width: 720px; margin: 0 auto; padding: 8px 20px 48px; color: var(--muted); font-size: 14px; text-align: center; }
+footer a { color: var(--muted); }
+
+.home h1 { font-size: 30px; }
+.home .line { font-size: 19px; color: var(--muted); margin: 4px 0 18px; }
+.home .links { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
+.home .links a { display: inline-block; padding: 10px 18px; border-radius: 999px; background: var(--paper); border: 1px solid var(--hair); text-decoration: none; color: var(--ink); }
+.home .links a:hover, .home .links a:focus-visible { border-color: var(--cobalt); }
