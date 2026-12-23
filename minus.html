@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>לפני שהמינוס מגיע: כמה אפשר להוציא היום · כספון</title>
+<meta name="description" content="כספון רואה מה עוד יורד לפני המשכורת, ואומר מראש כשהחשבון בדרך למינוס. וגם מחשבון: כמה עולה המינוס בכל בנק.">
+<meta property="og:title" content="לפני שהמינוס מגיע: כמה אפשר להוציא היום">
+<meta property="og:description" content="מספר אחד לכל יום, עד המשכורת. וכמה המינוס עולה, בנק מול בנק.">
+<meta property="og:locale" content="he_IL">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+@font-face { font-family: Rubik; src: url(fonts/Rubik-Bold.ttf) format("truetype"); font-weight: 700; font-display: swap; }
+.hero { display: block; padding: 18px 20px 0; overflow: hidden; }
+.hero .in { max-width: 960px; margin: 0 auto; }
+.bead { box-shadow: none; }
+.hero h1 { font-size: clamp(30px, 9vw, 50px); font-weight: 700; line-height: 1.12; letter-spacing: -.02em; margin: 34px 0 14px; text-wrap: balance; }
+.hero p { font-size: 19px; line-height: 1.55; margin: 0; max-width: 34em; color: rgba(255,255,255,.93); text-wrap: pretty; }
+.phone { width: min(300px, 82vw); margin: 32px auto 0; padding: 9px 9px 0; background: #0B102E; border-radius: 40px 40px 0 0; box-shadow: 0 0 0 1px rgba(255,255,255,.3), 0 26px 40px -10px rgba(0,8,60,.55); }
+.phone img { display: block; width: 100%; height: auto; border-radius: 31px 31px 0 0; }
+@media (min-width: 820px) {
+  .hero .two { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+  .hero h1 { margin-top: 0; }
+  .phone { width: 320px; margin: 30px 0 0; justify-self: center; }
+}
+.after { margin-top: 28px; }
+.calc { position: relative; padding: 30px 26px 28px; border-radius: 22px; color: #fff; background: linear-gradient(180deg, var(--cobalt-top), var(--cobalt) 60%, var(--cobalt-deep)); box-shadow: 0 14px 26px -16px rgba(26,51,190,.7); }
+.calc::after { content: ""; position: absolute; inset: 9px; border: 1.5px dashed rgba(255,255,255,.34); border-radius: 15px; pointer-events: none; }
+.calc p { margin-block: 0; color: #fff; }
+.hero h1 span { display: block; }
+.calc .what { font-size: 20px; margin: 0; color: rgba(255,255,255,.93); line-height: 1.35; }
+.year { display: flex; align-items: baseline; gap: 14px; margin: 2px 0 0; font-weight: 700; font-size: clamp(76px, 21vw, 124px); line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.year small { font-size: .34em; font-weight: 600; opacity: .72; letter-spacing: 0; }
+.calc .month { font-size: 17px; margin: 6px 0 24px; color: rgba(255,255,255,.9); font-variant-numeric: tabular-nums; }
+.ends { display: flex; justify-content: space-between; font-size: 15px; color: rgba(255,255,255,.86); margin-top: 8px; font-variant-numeric: tabular-nums; }
+.ends b { font-weight: 600; color: #fff; }
+input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 48px; background: none; margin: 0; cursor: grab; }
+input[type=range]:active { cursor: grabbing; }
+input[type=range]::-webkit-slider-runnable-track { height: 12px; border-radius: 6px; background: linear-gradient(to left, #F6F3EC var(--at, 25%), rgba(0,10,74,.36) var(--at, 25%)); box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
+input[type=range]::-moz-range-track { height: 12px; border-radius: 6px; background: linear-gradient(to left, #F6F3EC var(--at, 25%), rgba(0,10,74,.36) var(--at, 25%)); }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 54px; height: 40px; margin-top: -14px; border-radius: 20px; border: 1px solid #fff; background: linear-gradient(90deg, transparent 18px, #2340D8 18px 20px, transparent 20px 25px, #2340D8 25px 27px, transparent 27px 32px, #2340D8 32px 34px, transparent 34px) 0 13px / 100% 13px no-repeat, linear-gradient(#fff, #E9E3D6); box-shadow: 0 6px 12px -3px rgba(0,10,74,.6); }
+input[type=range]::-moz-range-thumb { width: 54px; height: 40px; border-radius: 20px; border: 1px solid #fff; background: linear-gradient(#fff, #E9E3D6); box-shadow: 0 6px 12px -3px rgba(0,10,74,.6); }
+input[type=range]:focus-visible { outline: 3px solid #C6F135; outline-offset: 2px; border-radius: 24px; }
+.sheet h2.first { border: 0; margin-top: 0; padding-top: 0; font-size: 23px; line-height: 1.3; }
+.note { color: var(--muted) !important; font-size: 15px; margin: 2px 0 14px; }
+.banks { list-style: none; padding: 0 !important; margin: 0 0 8px; }
+.banks li { margin: 0 !important; }
+.banks button { width: 100%; font: inherit; color: inherit; background: none; border: 0; border-radius: 12px; cursor: pointer; display: grid; grid-template-columns: 104px 1fr 76px; gap: 12px; align-items: center; min-height: 48px; padding: 4px 10px; text-align: start; }
+.banks button:hover { background: rgba(35,64,216,.07); }
+.banks button:focus-visible { outline: 2px solid var(--cobalt); }
+.banks .n { font-size: 16px; line-height: 1.25; }
+.banks .n small { display: block; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.banks .bar { height: 14px; border-radius: 4px 0 0 4px; background: var(--cobalt); opacity: .42; width: var(--w); transition: opacity .15s; }
+.banks .v { font-variant-numeric: tabular-nums; font-weight: 600; text-align: end; white-space: nowrap; }
+.banks [aria-pressed=true] { background: rgba(35,64,216,.09); }
+.banks [aria-pressed=true] .bar { opacity: 1; }
+@media (prefers-color-scheme: dark) { .banks .bar { background: #6F86FF; opacity: .55; } }
+.banks [aria-pressed=true] .n { font-weight: 600; }
+.steps { counter-reset: s; list-style: none; padding: 0 !important; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 34px 1fr; gap: 12px; margin: 12px 0 !important; }
+.steps li::before { content: counter(s); width: 34px; height: 34px; border-radius: 10px; background: var(--paper); border: 1px solid var(--hair); display: grid; place-items: center; font-weight: 600; }
+.about { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 24px; border: 1px solid var(--hair); background: var(--paper); color: var(--ink); text-decoration: none; font-weight: 600; margin: 8px 0; }
+.about:hover { border-color: var(--cobalt); }
+.get { display: flex; align-items: center; justify-content: center; min-height: 58px; border-radius: 29px; background: #C6F135; color: #14161F !important; font-weight: 600; font-size: 18px; text-decoration: none; margin: 20px 0 6px; }
+.get:hover { background: #B9E428; } .get:active { transform: translateY(1px); }
+@media (max-width: 420px) { .banks button { grid-template-columns: 88px 1fr 70px; padding: 4px 6px; } }
+</style>
+</head>
+<body>
+<header class="canopy hero"><div class="in">
+  <a class="brand" href="./"><span class="bead" aria-hidden="true"></span>כספון <span class="latin">Kaspon</span></a>
+  <div class="two">
+    <div>
+      <h1><span>לפני שהמינוס מגיע:</span> כמה אפשר להוציא היום</h1>
+      <p>כספון רואה מה עוד יורד לפני המשכורת, ואומר מראש כשהחשבון בדרך למינוס. ובכל יום מספר אחד: כמה אפשר להוציא היום.</p>
+    </div>
+    <div class="phone"><img src="home.webp" width="720" height="1193" alt="מסך הבית של כספון: אפשר להוציא היום 304 ₪, משכורת בעוד 18 ימים, ומעל הארנק הודעה: צפוי מינוס בעו״ש לפני המשכורת."></div>
+  </div>
+</div></header>
+<main class="after">
+<article class="sheet">
+<h2 class="first">כבר במינוס? זה מה שהוא עולה</h2>
+<p class="note">הזיזו את הסכום, ובחרו את הבנק שלכם ברשימה.</p>
+<div class="calc">
+  <p class="what" id="what">מינוס של <span id="amt">5,000</span> ₪ עולה בשנה</p>
+  <p class="year" aria-live="polite"><span id="year">575</span><small>₪</small></p>
+  <p class="month"><span id="month">48</span> ₪ בחודש, בריבית של <span id="rate">11.49</span>%</p>
+  <input type="range" id="r" min="0" max="20000" step="250" value="5000" aria-labelledby="what">
+  <div class="ends"><span>בלי מינוס</span><b>20,000 ₪</b></div>
+</div>
+<h2>אותו מינוס, בנק אחר</h2>
+<p class="note">כמה הוא עולה בשנה בכל בנק.</p>
+<ul class="banks" id="banks"></ul>
+<p class="note">הריבית הממוצעת שכל בנק גבה ממשקי בית על מינוס בתוך המסגרת, אוקטובר 2026. מקור: <a href="https://www.boi.org.il/information/interestrates/checking_account/">בנק ישראל</a>. הריבית שלכם יכולה להיות אחרת. החישוב הוא למינוס שנשאר אותו דבר כל השנה.</p>
+<h2>איפה רואים את הריבית שלכם</h2>
+<ol class="steps">
+<li><span>פותחים את האפליקציה או האתר של הבנק, ומחפשים "מסגרת אשראי" או "ריביות".</span></li>
+<li><span>מסתכלים על הריבית בתוך המסגרת. מעבר למסגרת היא גבוהה יותר.</span></li>
+<li><span>משווים לרשימה כאן. אם שלכם גבוהה, אפשר לבקש מהבנק להוריד אותה.</span></li>
+</ol>
+<h2>וכמה אפשר להוציא היום?</h2>
+<p>את זה כספון מראה: מספר אחד לכל יום, עד המשכורת, אחרי הכרטיסים, התשלומים והחיובים הקבועים. גם המחשבון הזה נמצא באפליקציה, על המינוס שלכם.</p>
+<a class="about" href="./">על כספון</a>
+</article>
+</main>
+<footer><a href="privacy.html">פרטיות</a> · <a href="terms.html">תנאי שימוש</a></footer>
+<script>
+const avg=11.49,banks=[['יהב',8.21],['ירושלים',8.26],['וואן זירו',8.43],['מסד',9.46],['דיסקונט',10.61],['הבינלאומי',11.04],['הפועלים',11.30],['מרכנתיל',11.97],['מזרחי טפחות',12.92],['לאומי',13.20]];
+const $=i=>document.getElementById(i),f=n=>Math.round(n).toLocaleString('en-US');let rate=avg,at=-1;
+const rows=banks.map(([n,p],i)=>{const li=document.createElement('li'),b=document.createElement('button');b.type='button';
+  const name=document.createElement('span');name.className='n';name.textContent=n;const s=document.createElement('small');s.textContent=p.toFixed(2)+'%';name.append(s);
+  const bar=document.createElement('span');bar.className='bar';bar.style.setProperty('--w',(p/13.2*100)+'%');const v=document.createElement('span');v.className='v';b.append(name,bar,v);
+  b.onclick=()=>{at=at===i?-1:i;rate=at<0?avg:p;draw()};li.append(b);$('banks').append(li);return{b,v,p}});
+function draw(){const m=+$('r').value;$('r').style.setProperty('--at',(m/200)+'%');$('amt').textContent=f(m);$('year').textContent=f(m*rate/100);$('month').textContent=f(m*rate/1200);$('rate').textContent=rate.toFixed(2);$('r').setAttribute('aria-valuetext',f(m)+' ₪');
+  rows.forEach(({b,v,p},i)=>{v.textContent=f(m*p/100)+' ₪';b.setAttribute('aria-pressed',i===at)})}
+$('r').oninput=draw;draw();
+</script>
+</body>
+</html>
