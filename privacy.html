@@ -15,19 +15,36 @@
 <main>
 <article class="sheet" lang="he" dir="rtl" id="he">
 <h1>מדיניות הפרטיות של כספון</h1>
-<p>עודכן: 15.12.2026</p>
+<p>עודכן: 30.12.2026</p>
 <p>כספון היא אפליקציה לניהול תקציב לאנדרואיד. האחראי על המידע (בעל השליטה במאגר): <bdi>Morad Zubidat</bdi>, בשם העסק כספון (ב־Google Play בשם Moradz), רח' הרקפות 2, קריית טבעון. אפשר לפנות אלינו בכתובת <a href="mailto:contact@moradz.dev">contact@moradz.dev</a>.</p>
 <h2>מה האפליקציה שומרת, ואיפה</h2>
-<p>מה שאתם רושמים בכספון — תנועות, חשבונות וכרטיסים, תקציבים, חיובים קבועים, תוכניות חיסכון, חובות, קטגוריות, הערות, תמונות קבלה שצירפתם וההגדרות שלכם — נשמר באחסון של האפליקציה בטלפון שלכם. הוא לא נשלח אלינו. אין בכספון חשבון משתמש, פרסומות או כלי מדידה (analytics).</p>
+<p>מה שאתם רושמים בכספון — תנועות, חשבונות וכרטיסים, תקציבים, חיובים קבועים, תוכניות חיסכון, חובות, קטגוריות, הערות, תמונות קבלה שצירפתם וההגדרות שלכם — נשמר באחסון של האפליקציה בטלפון שלכם. הוא לא נשלח אלינו. אין בכספון חשבון משתמש או פרסומות. מה שכן נשלח — ספירת שימוש ורכישת Pro — מפורט בהמשך.</p>
 <ul>
-<li><strong>הגיבוי של אנדרואיד:</strong> אם הגיבוי של הטלפון לחשבון Google שלכם פועל, אנדרואיד מעתיק אליו גם את הנתונים של כספון (בלי תמונות הקבלה), כמו שהוא עושה לאפליקציות אחרות, כדי שיחזרו בטלפון חדש. את זה עושה Google, לחשבון שלכם; אנחנו לא מקבלים את העותק. מפעילים ומכבים את זה בהגדרות אנדרואיד, תחת Google ← גיבוי.</li>
+<li><strong>הצפנה בטלפון:</strong> מסד הנתונים של כספון, עם כל מה שרשמתם בו, נשמר בטלפון מוצפן (SQLCipher), במפתח שנשמר במאגר המפתחות של אנדרואיד (Android Keystore). מה שלא מוצפן, באחסון של האפליקציה: תמונות הקבלה, שנשמרות לידו כקובצי תמונה רגילים; המספר של היום, כפי שהווידג'ט במסך הבית מציג אותו; וכמה הגדרות שאנדרואיד קורא בלי לפתוח את מסד הנתונים — המראה, השפה, הגדרות הנעילה, וההגדרה של הוצאות מהתראות התשלום (אם היא פועלת ואילו אפליקציות סימנתם).</li>
+<li><strong>הגיבוי של אנדרואיד:</strong> כספון לא נכלל בגיבוי של הטלפון לחשבון Google, וגם לא בהעברה לטלפון חדש. כדי להעביר את הנתונים לטלפון חדש, שומרים בכספון קובץ גיבוי ומשחזרים ממנו בטלפון החדש.</li>
 <li><strong>תזכורות:</strong> התראות שהטלפון עצמו מציג בזמן שבחרתם. שום דבר לא נשלח בשבילן.</li>
 <li><strong>נעילה בטביעת אצבע או בזיהוי פנים:</strong> אנדרואיד בודק את טביעת האצבע ומחזיר לכספון רק "אושר" או "לא אושר". כספון לא רואה את טביעת האצבע ולא שומר אותה.</li>
 <li><strong>ווידג'ט במסך הבית:</strong> אם הוספתם אותו, הוא מציג את המספר של היום על מסך הבית, וכל מי שרואה את המסך רואה אותו.</li>
-<li><strong>גיבוי וייצוא:</strong> קובץ גיבוי, קובץ CSV או PDF נוצרים רק כשאתם מבקשים, ונשמרים או נשלחים רק לאן שאתם בוחרים (למשל Google Drive או תיקייה בטלפון). קובץ הגיבוי לא מוצפן, ולכן כדאי לשמור אותו במקום שרק לכם יש גישה אליו.</li>
-<li><strong>ייבוא קובץ מהכרטיס או מהבנק:</strong> קובץ Excel או CSV שבחרתם או ששיתפתם לכספון נקרא בטלפון. נשמרות רק השורות שסימנתם, כתנועות; הקובץ עצמו לא נשמר אצל כספון ולא נשלח לשום מקום.</li>
+<li><strong>גיבוי וייצוא:</strong> קובץ גיבוי, קובץ CSV או PDF נוצרים רק כשאתם מבקשים, ונשמרים או נשלחים רק לאן שאתם בוחרים (למשל Google Drive או תיקייה בטלפון). אפשר לנעול את קובץ הגיבוי בסיסמה שלכם; סיסמה שנשכחה אי אפשר לשחזר, כי כספון לא שומר אותה. קובץ גיבוי בלי סיסמה, וקובצי CSV ו־PDF, לא מוצפנים, ולכן כדאי לשמור אותם במקום שרק לכם יש גישה אליו.</li>
+<li><strong>שיתוף תמונה:</strong> תמונה שמשתפים מכספון, למשל המספר של היום, עוברת רק לאפליקציה שבחרתם. איתה עובר משפט קצר עם קישור לעמוד של כספון ב־Google Play, ואפשר לשנות או למחוק אותו לפני השליחה. הקישור זהה לכולם: הוא אומר ל־Google Play שהגיעו אליו מתמונה משותפת, ולא מי שיתף אותה.</li>
+<li><strong>ייבוא קובץ מהכרטיס או מהבנק:</strong> קובץ PDF, Excel או CSV שבחרתם או ששיתפתם לכספון נקרא בטלפון. נשמרות רק השורות שסימנתם, כתנועות. אם מתחילים את ההגדרה הראשונה מדף חשבון של הבנק, נשמרות רק התשובות שאישרתם, כמו המשכורת והיתרה. הקובץ עצמו לא נשמר אצל כספון ולא נשלח לשום מקום.</li>
 <li><strong>הוצאות מהתראות התשלום (אנדרואיד):</strong> רק אם הפעלתם את זה ואישרתם בהגדרות הטלפון גישה להתראות. כספון קורא רק התראות מהאפליקציות שסימנתם; כל התראה אחרת לא נקראת. מתוך התראת תשלום נשמרים בטלפון רק הסכום, המטבע, שם בית העסק, ארבע הספרות האחרונות של הכרטיס, שם האפליקציה והשעה, כהצעה שמחכה לאישור שלכם; הטקסט של ההתראה לא נשמר. שום דבר לא נשלח. מכבים בכספון או בהגדרות אנדרואיד.</li>
 </ul>
+<h2>ספירת שימוש באפליקציה</h2>
+<p>כדי לדעת אם כספון עוזר לאנשים ומה כדאי לשפר, האפליקציה שולחת ספירה של פעולות. כל אחת מאלה נשלחת בדרך כלל פעם אחת מכל טלפון:</p>
+<ul>
+<li>השאלות הראשונות הושלמו (ועם זה שפת האפליקציה);</li>
+<li>נרשמה הוצאה או הכנסה בשבוע הראשון, בשבוע השני או בשבוע החמישי, ואם בשבוע החמישי זה קרה בארבעה ימים או יותר;</li>
+<li>נפתח דף של Pro, ומאיפה הוא נפתח;</li>
+<li>אחרי ביטול של מנוי Pro, התשובה שבחרתם לשאלה "מה לא התאים?", אם בחרתם;</li>
+<li>המספר של היום שותף כתמונה;</li>
+<li>נוסף דף חשבון מהבנק או מהכרטיס;</li>
+<li>משהו באפליקציה נתקע: סוג התקלה, המקום בקוד שבו היא קרתה וסוג המעבד. מה שכתוב בהודעת התקלה לא נשלח. כל תקלה נשלחת פעם אחת מכל גרסה, ועד עשר תקלות שונות.</li>
+</ul>
+<p>עם כל אחת נשלחות גרסת האפליקציה, ואם אתם בישראל או במקום אחר. <strong>לא נשלחים</strong> סכומים, שמות של בתי עסק, הערות, קטגוריות, חשבונות, או כל דבר אחר שרשמתם.</p>
+<p>כל ספירה יוצאת עם מספר אקראי חדש, בלי שם ובלי מזהה של הטלפון. לכן אין בה שום דבר שאומר ממי היא הגיעה, ואי אפשר למצוא או למחוק ספירות של אדם אחד. כתובת הרשת (IP) מגיעה לשרת כמו בכל חיבור לאינטרנט, אבל היא לא נשמרת ולא משמשת למציאת המיקום.</p>
+<p>הספירות נשמרות באיחוד האירופי, בפרנקפורט, אצל PostHog, שפועלת בשבילנו כספק שירות, עד שנה. הן לא נמכרות ולא משמשות לפרסום. <a href="https://posthog.com/privacy">מדיניות הפרטיות של PostHog</a>.</p>
+<p>אין חובה: אפשר לכבות את הספירה במסך הראשון, ב"פרטיות וספירת שימוש", או בכל רגע בהגדרות, ב"ספירת שימוש באפליקציה", והכול ממשיך לעבוד כרגיל. באיחוד האירופי, באזור הכלכלי האירופי, בבריטניה ובשווייץ, ובמדינה שלא מופיעה ברשימה שלנו, הספירה כבויה עד שמפעילים אותה; שם הבסיס המשפטי הוא ההסכמה שלכם, ואפשר לחזור ממנה באותו מתג.</p>
 <h2>רכישת Pro</h2>
 <p>התשלום על Pro עובר דרך Google Play. פרטי התשלום שלכם נשארים אצל Google; כספון לא מקבלת אותם. כדי לדעת אם Pro פעיל, האפליקציה משתמשת בשירות RevenueCat, שמקבל:</p>
 <ul>
@@ -39,7 +56,7 @@
 <p>RevenueCat נמצאת בארה"ב, ולכן המידע מועבר לשם, בהתאם להסכם עיבוד הנתונים בינינו לבין RevenueCat, שקובע איך המידע מוגן. רשומת הרכישה נשמרת כל עוד Pro פעיל, ועד 7 שנים אחרי שהרכישה האחרונה מסתיימת, ואז נמחקת; אפשר לבקש למחוק אותה קודם. למי שבאיחוד האירופי או בבריטניה: הבסיס המשפטי הוא ביצוע ההתקשרות (מתן Pro) ואינטרס לגיטימי לספור רכישות. RevenueCat פועל בשבילנו כספק שירות; <a href="https://www.revenuecat.com/privacy">מדיניות הפרטיות של RevenueCat</a>. Google מטפלת ברכישה עצמה לפי <a href="https://policies.google.com/privacy">מדיניות הפרטיות של Google</a>.</p>
 <h2>מחיקה</h2>
 <ul>
-<li>מחיקת האפליקציה, או "ניקוי נתונים" שלה בהגדרות אנדרואיד, מוחקת את כל מה שנשמר בה בטלפון. קבצי גיבוי או ייצוא ששמרתם במקום אחר נשארים שם, עד שתמחקו אותם, וכך גם עותק הגיבוי של אנדרואיד בחשבון Google שלכם, עד ש־Google מוחקת אותו או שאתם מוחקים אותו בהגדרות הגיבוי.</li>
+<li>מחיקת האפליקציה, או "ניקוי נתונים" שלה בהגדרות אנדרואיד, מוחקת את כל מה שנשמר בה בטלפון. קבצי גיבוי או ייצוא ששמרתם במקום אחר נשארים שם, עד שתמחקו אותם.</li>
 <li>כדי למחוק את רשומת הרכישות אצל RevenueCat, כתבו לנו ל־<a href="mailto:contact@moradz.dev">contact@moradz.dev</a>. הרכישה עצמה נשארת רשומה ב־Google Play, בחשבון Google שלכם.</li>
 </ul>
 <h2>הזכויות שלכם</h2>
@@ -52,19 +69,36 @@
 <article class="sheet" lang="en" dir="ltr" id="en">
 <p class="back"><a href="#he" lang="he" dir="rtl">עברית</a></p>
 <h1>Kaspon privacy policy</h1>
-<p>Last updated: 15 December 2026</p>
+<p>Last updated: 30 December 2026</p>
 <p>Kaspon is a budgeting app for Android. Responsible for your data (the controller): Morad Zubidat, trading as Kaspon ("Moradz" on Google Play), 2 HaRakafot St., Kiryat Tivon, Israel. You can reach us at <a href="mailto:contact@moradz.dev">contact@moradz.dev</a>.</p>
 <h2>What the app saves, and where</h2>
-<p>What you record in Kaspon — entries, accounts and cards, budgets, fixed bills, saving plans, debts, categories, notes, receipt photos you attach, and your settings — is saved in the app's storage on your phone. It isn't sent to us. Kaspon has no user account, no ads and no analytics.</p>
+<p>What you record in Kaspon — entries, accounts and cards, budgets, fixed bills, saving plans, debts, categories, notes, receipt photos you attach, and your settings — is saved in the app's storage on your phone. It isn't sent to us. Kaspon has no user account and no ads. What is sent — usage counts and buying Pro — is set out below.</p>
 <ul>
-<li><strong>Android's backup:</strong> if your phone backs up to your Google account, Android copies Kaspon's data there too (not the receipt photos), as it does for other apps, so it comes back on a new phone. Google does this, to your account; we don't receive the copy. You turn it on or off in Android's settings, under Google → Backup.</li>
+<li><strong>Encryption on the phone:</strong> Kaspon's database, with everything you record in it, is stored on your phone encrypted (SQLCipher), with a key kept in Android's keystore. Not encrypted, in the app's storage: receipt photos, stored beside it as ordinary image files; today's number as the home-screen widget shows it; and a few settings Android reads without opening the database — the appearance, the language, the lock's settings, and the setup of expenses from payment notifications (whether it's on and which apps you ticked).</li>
+<li><strong>Android's backup:</strong> Kaspon isn't part of your phone's backup to your Google account, or of a transfer to a new phone. To move your data to a new phone, save a Kaspon backup file and restore it there.</li>
 <li><strong>Reminders:</strong> notifications your phone shows at the times you chose. Nothing is sent for them.</li>
 <li><strong>Fingerprint or face lock:</strong> Android checks your fingerprint and tells Kaspon only "yes" or "no". Kaspon never sees or stores your fingerprint.</li>
 <li><strong>Home-screen widget:</strong> if you add it, it shows today's number on your home screen, where anyone who sees the screen can read it.</li>
-<li><strong>Backup and export:</strong> a backup, CSV or PDF file is made only when you ask, and saved or sent only where you choose (for example Google Drive or a folder on your phone). The backup file isn't encrypted, so keep it somewhere only you can reach.</li>
-<li><strong>Importing a card or bank file:</strong> an Excel or CSV file you pick or share to Kaspon is read on your phone. Only the rows you tick are saved, as entries; the file itself isn't kept by Kaspon or sent anywhere.</li>
+<li><strong>Backup and export:</strong> a backup, CSV or PDF file is made only when you ask, and saved or sent only where you choose (for example Google Drive or a folder on your phone). You can lock a backup file with your own passphrase; a forgotten passphrase can't be recovered, because Kaspon doesn't keep it. A backup file without a passphrase, and CSV and PDF files, aren't encrypted, so keep them somewhere only you can reach.</li>
+<li><strong>Sharing a picture:</strong> a picture you share from Kaspon, such as today's number, goes only to the app you pick. A short message with a link to Kaspon's page on Google Play goes with it, and you can change or delete it before sending. The link is the same for everyone: it tells Google Play that someone came from a shared picture, not who shared it.</li>
+<li><strong>Importing a card or bank file:</strong> a PDF, Excel or CSV file you pick or share to Kaspon is read on your phone. Only the rows you tick are saved, as entries. If you start the first setup from a bank statement, only the answers you confirm are saved, such as your salary and balance. The file itself isn't kept by Kaspon or sent anywhere.</li>
 <li><strong>Expenses from payment notifications (Android):</strong> only if you turn it on and allow notification access in your phone's settings. Kaspon reads notifications only from the apps you ticked; no other notification is read. From a payment notification it keeps, on your phone, only the amount, currency, shop name, the card's last four digits, the app's name and the time, as an offer waiting for your yes; the notification's text isn't kept. Nothing is sent. Turn it off in Kaspon or in Android's settings.</li>
 </ul>
+<h2>Usage counts</h2>
+<p>To learn whether Kaspon helps people and what to improve, the app sends a count of what's done in it. Each of these is normally sent once from each phone:</p>
+<ul>
+<li>the first questions were finished (with the app's language);</li>
+<li>an expense or income was added in the first, second or fifth week, and whether in the fifth week that happened on four days or more;</li>
+<li>a Pro page was opened, and where from;</li>
+<li>after cancelling a Pro subscription, the answer you picked to "What wasn't right for you?", if you did;</li>
+<li>today's number was shared as a picture;</li>
+<li>a bank or card statement was added;</li>
+<li>something in the app broke: the kind of error, where in the app's code it happened and the type of processor. The words of the error message aren't sent. Each error is sent once from each version, and at most ten different ones.</li>
+</ul>
+<p>With each go the app's version and whether you are in Israel or elsewhere. <strong>Never sent:</strong> amounts, shop names, notes, categories, accounts, or anything else you record.</p>
+<p>Each count goes out with a new random number, without your name and without anything that identifies your phone. So nothing in a count says who it came from, and one person's counts can't be found or deleted. Your network (IP) address reaches the server, as with any internet connection, but isn't stored or used to work out where you are.</p>
+<p>The counts are kept for up to a year in the European Union, in Frankfurt, by PostHog, which works for us as a service provider. They aren't sold or used for advertising. <a href="https://posthog.com/privacy">PostHog's privacy policy</a>.</p>
+<p>You don't have to take part: turn the counts off on the first screen, under "Privacy and usage counts", or at any time in Settings, and everything keeps working. In the European Economic Area, the UK and Switzerland, and in a country that isn't on our list, they are off until you turn them on; there the legal basis is your consent, which you can withdraw with the same switch.</p>
 <h2>Buying Pro</h2>
 <p>Pro is paid through Google Play. Your payment details stay with Google; Kaspon doesn't receive them. To know whether Pro is on, the app uses a service called RevenueCat, which receives:</p>
 <ul>
@@ -76,7 +110,7 @@
 <p>RevenueCat is in the United States, so this data is transferred there under the data processing agreement between us and RevenueCat, which sets out how the data is protected. The purchase record is kept while Pro is active and for up to 7 years after your last purchase ends, then deleted; you can ask us to delete it sooner. If you're in the EU or the UK: the legal basis is performing our contract with you (providing Pro) and our legitimate interest in counting purchases. RevenueCat works for us as a service provider; <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>. Google handles the purchase itself under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
 <h2>Deleting</h2>
 <ul>
-<li>Deleting the app, or clearing its data in Android's settings, deletes everything it saved on the phone. Backup or export files you saved elsewhere stay there until you delete them, and so does Android's backup copy in your Google account, until Google removes it or you delete it in the backup settings.</li>
+<li>Deleting the app, or clearing its data in Android's settings, deletes everything it saved on the phone. Backup or export files you saved elsewhere stay there until you delete them.</li>
 <li>To delete the purchase record at RevenueCat, write to <a href="mailto:contact@moradz.dev">contact@moradz.dev</a>. The purchase itself stays recorded in Google Play, in your Google account.</li>
 </ul>
 <h2>Your rights</h2>
