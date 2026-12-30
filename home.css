@@ -1,0 +1,54 @@
+/* The front page: the whole first screen is the app's cobalt lacquer, with
+   the app itself rising out of it. */
+@font-face { font-family: Rubik; src: url(fonts/Rubik-Bold.ttf) format("truetype"); font-weight: 700; font-display: swap; }
+::selection { background: var(--lime); color: #14180A; }
+
+.lacquer {
+  color: #fff; overflow: hidden; border-radius: 0 0 34px 34px;
+  background:
+    radial-gradient(120% 60% at 78% 0, rgba(255,255,255,.13), transparent 62%),
+    linear-gradient(180deg, var(--cobalt-top), var(--cobalt) 46%, #14259A);
+}
+.lacquer header, .lacquer main { max-width: 1080px; margin: 0 auto; padding-inline: 22px; }
+.lacquer header { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; }
+.lacquer .brand { min-height: 48px; }
+.lacquer .lang { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; }
+.lacquer main { display: block; margin-top: 0; padding-bottom: 0; }
+.lacquer a:focus-visible { outline-color: var(--lime); }
+
+.say { padding-top: 26px; }
+.say h1 { font-size: clamp(42px, 12.4vw, 84px); font-weight: 700; line-height: 1.04; letter-spacing: -.025em; margin: 0; text-wrap: balance; }
+.say h1 em { font-style: normal; color: var(--lime); }
+.say p { font-size: 19px; line-height: 1.5; margin: 16px 0 0; max-width: 26em; color: #E9EDFF; text-wrap: pretty; }
+
+/* A card-stock tag with its hole: it says when, and isn't a button. */
+.soon {
+  position: relative; display: block; width: fit-content; margin-top: 26px; padding: 8px 18px 9px; padding-inline-start: 44px;
+  font-size: 17px; font-weight: 600; line-height: 1.3; color: #1D1B16; white-space: nowrap;
+  background: radial-gradient(circle at var(--hole) 50%, transparent 5px, #D9D1C2 5.5px 7px, transparent 7.5px), radial-gradient(circle at var(--hole) 50%, transparent 5px, #FBF8F1 5.5px);
+  clip-path: polygon(var(--tag));
+  --hole: 24px; --tag: 14px 0, 100% 0, 100% 100%, 14px 100%, 0 70%, 0 30%;
+}
+[dir=rtl] .soon { --hole: calc(100% - 24px); --tag: 0 0, calc(100% - 14px) 0, 100% 30%, 100% 70%, calc(100% - 14px) 100%, 0 100%; }
+.follow { display: block; width: fit-content; padding: 11px 0; margin-top: 8px; line-height: 26px; color: #fff; font-size: 17px; text-decoration-color: rgba(255,255,255,.5); text-decoration-thickness: 1px; }
+.follow:hover { text-decoration-color: #fff; }
+
+.phone {
+  width: min(330px, 84vw); height: 520px; margin: 30px auto 0; padding: 9px 9px 0; overflow: hidden;
+  background: #0B102E; border-radius: 42px 42px 0 0;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.28), 0 30px 46px -12px rgba(0, 8, 60, .7);
+}
+.phone img { display: block; width: 100%; height: auto; border-radius: 33px 33px 0 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .phone { animation: rise .9s cubic-bezier(.16, 1, .3, 1) both; }
+  @keyframes rise { from { transform: translateY(46px); } }
+}
+
+@media (min-width: 820px) {
+  .lacquer main { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; min-height: min(760px, calc(100vh - 150px)); }
+  .say { padding: 20px 0 60px; }
+  .phone { width: 340px; height: 640px; margin: 34px auto 0; align-self: end; }
+}
+
+footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 22px; padding-top: 14px; }
+footer nav a { display: inline-flex; align-items: center; min-height: 48px; font-size: 16px; color: var(--ink); }
